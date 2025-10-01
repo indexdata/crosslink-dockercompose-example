@@ -1,336 +1,106 @@
 [
   {
-    "id": "e86da430-4a45-57eb-a348-d4e9570f355c",
-    "name": "Melbourne dev tenant",
-    "description": "melbourne",
-    "organizationId": "999999",
-    "type": "institution",
+    "addresses": [],
+    "description": "sunygen",
     "email": "reshare-dev@indexdata.com",
-    "symbols": [
-      {
-        "id": "f61034af-0c6b-5306-88b7-2bd581b19344",
-        "symbol": "AU-MELBOURNE",
-        "authority": "ISIL"
-      }
-    ],
     "endpoints": [
       {
-        "id": "44c7e368-1135-53e2-b789-253e7da78335",
-        "entry": "e86da430-4a45-57eb-a348-d4e9570f355c",
-        "name": "MELBOURNE ISO18626 Service",
-        "type": "ISO18626",
-        "address": "https://trove-dev-okapi.ap-southeast-2.folio.indexdata.com/_/invoke/tenant/melbourne/rs/externalApi/iso18626"
+        "address": "https://na05-psb.alma.exlibrisgroup.com/view/P2PServlet?type=iso18626",
+        "entry": "ccd6ad68-0326-5426-bfb8-9174859843f4",
+        "id": "185cd926-b684-5bf4-95b7-922f997fdef5",
+        "name": "SUNYGEN ISO18626 Service",
+        "type": "ISO18626"
       }
     ],
+    "id": "ccd6ad68-0326-5426-bfb8-9174859843f4",
+    "name": "SUNY Geneseo",
     "networks": [
       {
-        "id": "d55f3cff-bf71-500e-85f9-b4a74199c1b1",
-        "name": "NSW & ACT Higher Education",
         "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
+        "id": "94964646-3266-588d-90a9-408e40055216",
+        "name": "SUNY",
         "priority": 1
-      },
+      }
+    ],
+    "organizationId": "999999",
+    "symbols": [
       {
-        "id": "a6a1451d-c0d0-5416-bfce-bcefa310cc78",
-        "name": "Queensland",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 2
-      },
-      {
-        "id": "7d0f82de-905f-57de-b041-928fddd0f6b1",
-        "name": "Tasmania",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 3
-      },
-      {
-        "id": "36801e6d-ed11-5203-99f5-4736107adceb",
-        "name": "Western Australia",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 4
-      },
-      {
-        "id": "84fcd0ff-da15-5285-a45a-5abcc6e1b023",
-        "name": "Victoria",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 5
-      },
-      {
-        "id": "d4284915-859b-59b2-b6f2-2990340278c2",
-        "name": "National",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 6
+        "authority": "ISIL",
+        "id": "5df3b060-417c-59d9-a440-2bf85b70ef4f",
+        "symbol": "SUNYGEN"
       }
     ],
     "tiers": [
       {
+        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
+        "cost": 0,
         "id": "6bb0026f-8127-528f-bb39-30d8d90e47bd",
+        "level": "Standard",
         "name": "Reciprocal Peer to Peer - Core Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Standard",
-        "cost": 0.0
-      },
-      {
-        "id": "23e7ec42-affc-57db-b383-770f5668ffe5",
-        "name": "Reciprocal Peer to Peer - Core Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Standard",
-        "cost": 0.0
-      },
-      {
-        "id": "09c24f58-3827-5bed-8c5e-9c964dc4078a",
-        "name": "Premium Pay for Peer - Core Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Standard",
-        "cost": 31.27
-      },
-      {
-        "id": "62ff7682-9a06-51cf-8a6e-a4ef0cb20f9d",
-        "name": "Premium Pay for Peer - Core Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Standard",
-        "cost": 20.36
-      },
-      {
-        "id": "53c416eb-0c78-5e30-8268-b3e9233e160a",
-        "name": "Premium Pay for Peer - Rush Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Rush",
-        "cost": 57.09
-      },
-      {
-        "id": "a9505ca0-31b1-5bba-8772-c3f3ef536b48",
-        "name": "Premium Pay for Peer - Rush Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Rush",
-        "cost": 40.45
-      },
-      {
-        "id": "940d6a2e-7e5d-5841-83ae-0152312cdfe7",
-        "name": "Premium Pay for Peer - Express Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Express",
-        "cost": 77.27
-      },
-      {
-        "id": "010889d1-1caa-5b52-8fa1-3bcf9c3fa2a2",
-        "name": "Premium Pay for Peer - Express Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Express",
-        "cost": 60.91
+        "type": "Loan"
       }
     ],
-    "addresses": [
-      {
-        "id": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-        "entry": "e86da430-4a45-57eb-a348-d4e9570f355c",
-        "type": "Shipping",
-        "addressComponents": [
-          {
-            "id": "03f06005-73fc-5232-9422-46327f231c64",
-            "address": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-            "type": "Thoroughfare",
-            "value": "78 Hungry Lane"
-          },
-          {
-            "id": "ba0a639d-5ef5-5e17-83ca-b377d0af3c86",
-            "address": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-            "type": "Locality",
-            "value": "Somewhere"
-          },
-          {
-            "id": "7ade7af5-d057-58de-808d-48a61c5d6f68",
-            "address": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-            "type": "AdministrativeArea",
-            "value": "ACT"
-          },
-          {
-            "id": "a41c0d50-bd81-5a18-9d1d-ed0fc6487b3e",
-            "address": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-            "type": "PostalCode",
-            "value": "2600"
-          },
-          {
-            "id": "728e9275-e81d-5c58-8bc4-c6ce1a59ffa4",
-            "address": "d1452c3a-1a86-50b6-8c1a-f3389eadfd51",
-            "type": "CountryCode",
-            "value": "AUS"
-          }
-        ]
-      }
-    ]
+    "type": "institution"
   },
   {
-    "id": "27fb1f01-1e38-585d-be29-77b2e43eac7b",
-    "name": "Sydney dev tenant",
-    "description": "sydney",
-    "organizationId": "999999",
-    "type": "institution",
+    "addresses": [],
+    "description": "sunygen_a",
+    "id": "0eee621f-d7ad-56c3-9b7e-061d084a0e62",
+    "name": "SUNY Geneseo / Default branch",
+    "parent": "ccd6ad68-0326-5426-bfb8-9174859843f4",
+    "symbols": [],
+    "type": "branch"
+  },
+  {
+    "addresses": [],
+    "description": "sunybuf",
     "email": "reshare-dev@indexdata.com",
-    "symbols": [
-      {
-        "id": "22836b4a-afed-5a8c-bd9b-de2d58c0c0fd",
-        "symbol": "AU-SYDNEY",
-        "authority": "ISIL"
-      }
-    ],
     "endpoints": [
       {
-        "id": "c37a0d49-4add-5a14-8302-b83ed9b9c9a9",
-        "entry": "27fb1f01-1e38-585d-be29-77b2e43eac7b",
-        "name": "SYDNEY ISO18626 Service",
-        "type": "ISO18626",
-        "address": "https://trove-dev-okapi.ap-southeast-2.folio.indexdata.com/_/invoke/tenant/sydney/rs/externalApi/iso18626"
+        "address": "https://na05-psb.alma.exlibrisgroup.com/view/P2PServlet?type=iso18626",
+        "entry": "0aaad74c-f40f-5c4c-bf00-5f4438e620f3",
+        "id": "8ad62c3b-e6bc-59ba-a201-3487bf146928",
+        "name": "SUNYBUF ISO18626 Service",
+        "type": "ISO18626"
       }
     ],
+    "id": "0aaad74c-f40f-5c4c-bf00-5f4438e620f3",
+    "name": "SUNY Buffalo",
     "networks": [
       {
-        "id": "84fcd0ff-da15-5285-a45a-5abcc6e1b023",
-        "name": "Victoria",
         "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
+        "id": "94964646-3266-588d-90a9-408e40055216",
+        "name": "SUNY",
         "priority": 1
-      },
+      }
+    ],
+    "organizationId": "999999",
+    "symbols": [
       {
-        "id": "cf3a39cf-4596-5c23-aa81-3b289c052c08",
-        "name": "Queensland Public",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 2
-      },
-      {
-        "id": "7a763dd2-53ed-580a-bfd4-6cdb8a91eebf",
-        "name": "Sydney Metro",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 3
-      },
-      {
-        "id": "c55c0138-a5b2-5b07-b618-689ea397a56e",
-        "name": "NSW Regional",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 4
-      },
-      {
-        "id": "a6a1451d-c0d0-5416-bfce-bcefa310cc78",
-        "name": "Queensland",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 5
-      },
-      {
-        "id": "d4284915-859b-59b2-b6f2-2990340278c2",
-        "name": "National",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "priority": 6
+        "authority": "ISIL",
+        "id": "8ab51417-f960-5dfd-8959-43e828496066",
+        "symbol": "SUNYBUF"
       }
     ],
     "tiers": [
       {
+        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
+        "cost": 0,
         "id": "6bb0026f-8127-528f-bb39-30d8d90e47bd",
+        "level": "Standard",
         "name": "Reciprocal Peer to Peer - Core Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Standard",
-        "cost": 0.0
-      },
-      {
-        "id": "23e7ec42-affc-57db-b383-770f5668ffe5",
-        "name": "Reciprocal Peer to Peer - Core Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Standard",
-        "cost": 0.0
-      },
-      {
-        "id": "09c24f58-3827-5bed-8c5e-9c964dc4078a",
-        "name": "Premium Pay for Peer - Core Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Standard",
-        "cost": 31.27
-      },
-      {
-        "id": "62ff7682-9a06-51cf-8a6e-a4ef0cb20f9d",
-        "name": "Premium Pay for Peer - Core Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Standard",
-        "cost": 20.36
-      },
-      {
-        "id": "53c416eb-0c78-5e30-8268-b3e9233e160a",
-        "name": "Premium Pay for Peer - Rush Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Rush",
-        "cost": 57.09
-      },
-      {
-        "id": "a9505ca0-31b1-5bba-8772-c3f3ef536b48",
-        "name": "Premium Pay for Peer - Rush Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Rush",
-        "cost": 40.45
-      },
-      {
-        "id": "940d6a2e-7e5d-5841-83ae-0152312cdfe7",
-        "name": "Premium Pay for Peer - Express Loan",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Loan",
-        "level": "Express",
-        "cost": 77.27
-      },
-      {
-        "id": "010889d1-1caa-5b52-8fa1-3bcf9c3fa2a2",
-        "name": "Premium Pay for Peer - Express Copy",
-        "consortium": "d5ab4617-d503-588e-802c-df8d25bb411f",
-        "type": "Copy",
-        "level": "Express",
-        "cost": 60.91
+        "type": "Loan"
       }
     ],
-    "addresses": [
-      {
-        "id": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-        "entry": "27fb1f01-1e38-585d-be29-77b2e43eac7b",
-        "type": "Shipping",
-        "addressComponents": [
-          {
-            "id": "f470779a-502b-5909-be2b-7feda6aa3592",
-            "address": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-            "type": "Thoroughfare",
-            "value": "38 Somebody Road"
-          },
-          {
-            "id": "561c019f-c79e-59a6-953f-cc0f4c925fea",
-            "address": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-            "type": "Locality",
-            "value": "Rainbow Ville"
-          },
-          {
-            "id": "5f2bddaa-1ff9-5064-a118-5239ebe852b8",
-            "address": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-            "type": "AdministrativeArea",
-            "value": "NSW"
-          },
-          {
-            "id": "025ea733-8aee-57d3-83c4-90abe8f74482",
-            "address": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-            "type": "PostalCode",
-            "value": "2600"
-          },
-          {
-            "id": "950afde7-b493-5459-9223-67bb25a16c50",
-            "address": "401dd402-4a6d-587a-ba5f-5c2b7a05f6c2",
-            "type": "CountryCode",
-            "value": "AUS"
-          }
-        ]
-      }
-    ]
+    "type": "institution"
+  },
+  {
+    "addresses": [],
+    "description": "sunybuf_a",
+    "id": "21e595b3-737c-5c65-9dfd-d227e2115709",
+    "name": "SUNY Buffalo / Default branch",
+    "parent": "0aaad74c-f40f-5c4c-bf00-5f4438e620f3",
+    "symbols": [],
+    "type": "branch"
   }
 ]
