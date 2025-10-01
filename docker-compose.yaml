@@ -1,0 +1,62 @@
+services:
+  crosslink-illmock:
+    image: ghcr.io/indexdata/crosslink-illmock:main
+    container_name: crosslink-illmock
+    environment:
+      HTTP_PORT: "8080"
+      CLEAN_TIMEOUT: "24h"
+      #MOCK_DIRECTORY_ENTRIES_PATH: "/directory.json.gz"
+      MOCK_DIRECTORY_ENTRIES_PATH: "/directory.json"
+      PEER_URL: "http://crosslink-broker:8080/iso18626"
+    ports:
+      - "8082:8080"
+    volumes:
+      #- ./dir.json.gz:/directory.json.gz:ro
+      - ./dir.json:/directory.json:ro
+    restart: unless-stopped
+
+  crosslink-broker:
+    image: ghcr.io/indexdata/crosslink-broker:main
+    container_name: crosslink-broker
+    environment:
+      HTTP_PORT: "8080"
+      BROKER_MODE: "transparent"
+      BROKER_SYMBOL: "ISIL:BROKER_DEV"
+      DIRECTORY_ADAPTER: "api"
+      DIRECTORY_API_URL: "http://crosslink-illmock:8080/directory/entries"
+      HOLDINGS_ADAPTER: "sru"
+      MOCK_CLIENT_URL: "http://crosslink-illmock:8080/iso18626"
+      OFFERED_COSTS: "true"
+      SRU_URL: "http://crosslink-illmock:8080/sru"
+      TENANT_TO_SYMBOL: "ISIL:AU-{tenant}"
+      DB_TYPE: "postgres"
+      DB_HOST: "postgres"
+      DB_PORT: "5432"
+      DB_DATABASE: "crosslink"
+      DB_USER: "crosslink"
+      DB_PASSWORD: "changeme"
+    ports:
+      - "8081:8080"
+    restart: unless-stopped
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:15
+    container_name: crosslink-postgres
+    environment:
+      POSTGRES_DB: crosslink
+      POSTGRES_USER: crosslink
+      POSTGRES_PASSWORD: changeme
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # optional: run an init script to preload schema/data
+      # put your SQL file(s) in ./initdb
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+
